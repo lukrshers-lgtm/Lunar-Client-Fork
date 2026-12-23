@@ -1,0 +1,13 @@
+[
+  {
+    "modid": "lunarclientforge",
+    "name": "Lunar Client Forge Remake",
+    "description": "A standalone Forge 1.8.9 mod that integrates the existing repository resources.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/lukrshers-lgtm/Lunar-Client-Fork",
+    "authorList": ["LunarClientForge"],
+    "credits": "Uses only the assets already present in this repository.",
+    "logoFile": ""
+  }
+]
